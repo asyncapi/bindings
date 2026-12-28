@@ -43,7 +43,7 @@ This object MUST NOT contain any properties. Its name is reserved for future use
 <a name="channel"></a>
 ## Channel Binding Object
 
-The Anypoint MQ [Channel Binding Object](https://github.com/asyncapi/spec/blob/master/spec/asyncapi.md#channel-bindings-object) is defined by a [JSON Schema](json_schemas/channel.json), which defines these fields:
+The Anypoint MQ [Channel Binding Object](https://github.com/asyncapi/spec/blob/master/spec/asyncapi.md#channel-bindings-object) is defined by a JSON Schema, which defines these fields:
 
 Field Name | Type | Description
 ---|:---:|---
@@ -55,7 +55,7 @@ Note that an Anypoint MQ exchange can only be sent to, not received from. To rec
 
 ### Examples
 
-The following example shows two channels where does not apply any bindings and the second one applying `anyointmq` bindings.
+The following example shows two channels where does not apply any bindings and the second one applying `anypointmq` bindings.
 
 ```yaml
 channels:
