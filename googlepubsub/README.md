@@ -111,7 +111,7 @@ Field Name | Type | Description
 ### Schema Definition Object
 
 The `Schema Definition Object` is used to describe the Google Cloud Pub/Sub
-[Schema]([Schema](https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas#Schema)) Object with AsyncAPI.
+[Schema](https://cloud.google.com/pubsub/docs/reference/rest/v1/projects.schemas#Schema) Object with AsyncAPI.
 While some of this information could be, or is, described using native AsyncAPI, for consistency it makes sense to
 provide this information here at all times, especially for cases where AsyncAPI does not natively support describing
 payloads using a supported Google Cloud Pub/Sub schema format like Protobuf.
